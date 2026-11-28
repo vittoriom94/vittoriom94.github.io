@@ -4,7 +4,7 @@ date = "2022-07-21"
 aliases = ["about-us","about-hugo","contact"]
 pageStyle = "narrow"
 [ author ]
-  name = "Hugo Authors"
+  name = "Vittorio Mattei"
 +++
 
 Welcome to my personal website!  

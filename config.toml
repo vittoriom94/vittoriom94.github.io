@@ -8,6 +8,8 @@ paginate = 12
 enableEmoji = true
 enableRobotsTXT = true
 googleAnalytics = ""
+# Used only for Seo schema
+copyright = "This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License."
 
 [sitemap]
   changefreq = "monthly"
@@ -19,7 +21,7 @@ googleAnalytics = ""
 
 [menu]
   [[menu.main]]
-    name = "Rèsumè"
+    name = "Résumé"
     url = "/resume/resume.pdf"
     weight = 1
 
@@ -40,9 +42,18 @@ googleAnalytics = ""
 
 [params]
   description = "Vittorio Mattei's personal website and blog. Software engineer talking about programming, design, python and the IT world." # site description
-  keywords = "portfolio resume blog coding programming python software engineering developer" # site keywords
+  keywords = ["Vittorio Mattei", "software engineer", "python", "portfolio", "resume"] # site keywords
+  # default Open Graph / Twitter share image
+  images = ["/images/me/avatar.jpeg"]
 
   license= 'Released under <a rel="license external nofollow noopener noreffer" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">CC BY-NC 4.0</a>'
+[params.author]
+  name = "Vittorio Mattei"
+  link = "https://vittoriomattei.com/about/"
+[params.app]
+  title = "Vittorio Mattei"
+[params.seo]
+  image = "/images/me/avatar.jpeg"
 [params.home]
   paginate = 0
   [params.home.profile]
@@ -70,9 +81,6 @@ Twitter = true
 Facebook = true
 Reddit = true
 Linkedin = true
-
-# Used only for Seo schema
-copyright = "This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License."
 
 [author]
   name = "Vittorio Mattei"
