@@ -3,6 +3,7 @@ relativeurls=true
 languageCode = "en-us"
 title = "Vittorio Mattei"
 theme = "FixIt"
+defaultContentLanguage = "en"
 
 paginate = 12
 enableEmoji = true
@@ -87,3 +88,33 @@ Linkedin = true
 
   [params.publisher]
     name = "Vittorio Mattei"
+
+[languages]
+  [languages.en]
+    weight = 1
+    languageName = "English"
+    languageCode = "en-us"
+  [languages.it]
+    weight = 2
+    languageName = "Italiano"
+    languageCode = "it-it"
+    [languages.it.params]
+      description = "Sito personale di Vittorio Mattei, software engineer e ingegnere informatico. Esperienza, formazione e progetti."
+      [languages.it.params.home.profile]
+        subtitle = "Uno spazio dedicato al codice"
+    [[languages.it.menu.main]]
+      name = "Curriculum"
+      url = "https://vittoriomattei.com/resume/resume.pdf"
+      weight = 1
+    [[languages.it.menu.main]]
+      name = "Blog"
+      url = "https://vittoriomattei.com/posts/"
+      weight = 2
+    [[languages.it.menu.main]]
+      name = "Categorie"
+      url = "https://vittoriomattei.com/categories/"
+      weight = 3
+    [[languages.it.menu.main]]
+      name = "Chi sono"
+      url = "/chi-sono/"
+      weight = 4
